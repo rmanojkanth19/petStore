@@ -1,5 +1,5 @@
 package endpoints;
 
-public class Route {
+public class  Route {
 
 }
