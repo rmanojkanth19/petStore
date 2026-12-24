@@ -5,8 +5,8 @@
     <classes>
       <class name="api.test.UserTests">
         <methods>
-          <include name="createUser"/>
           <include name="setUpdata"/>
+          <include name="getUser"/>
         </methods>
       </class> <!-- api.test.UserTests -->
     </classes>
