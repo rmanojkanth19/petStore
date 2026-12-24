@@ -1,0 +1,40 @@
+package api.endpoints;
+import static io.restassured.RestAssured.*;
+
+import api.payload.Pet;
+import io.restassured.http.ContentType;
+import io.restassured.response.Response;
+
+public class PetEndPoints {
+	
+	public static Response addAPet(Pet payload)
+	{
+		Response response = given().accept(ContentType.JSON).contentType(ContentType.JSON).body(payload)
+				            .when().post(Route.addPetUrl);		
+		return response;
+	}
+	
+	public static Response getPetById(String petId)
+	{
+		Response response = given().pathParam("petId",petId)
+				.accept(ContentType.JSON).contentType(ContentType.JSON)
+				.when().get(Route.findPetById);
+		return response;
+	}
+	
+	public static Response updatePetById(Pet payload, String petId)
+	{
+		Response response = given().accept(ContentType.JSON).contentType(ContentType.JSON).body(payload)
+	            .when().post(Route.updatePetById);
+		return response;
+	}
+	
+	public static Response deletePetById(String petId)
+	{
+		Response response = given().pathParam("petId",petId)
+				.accept(ContentType.JSON).contentType(ContentType.JSON)
+				.when().delete(Route.deletePetById);
+		return response;
+	}
+
+}
