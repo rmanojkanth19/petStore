@@ -84,7 +84,7 @@ public class UserTests {
 		System.out.println("Inside get user after delete user");
 		Response response = UserEndPoints.getUser(this.userpayload.getUsername());
 		response.then().log().all();
-		Assert.assertEquals(response.getStatusCode(),400);
+		Assert.assertEquals(response.getStatusCode(),404);
 	}
 	
 	

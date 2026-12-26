@@ -37,7 +37,7 @@ public class UserEndPoints {
     public static Response deleteUser(String username)
     {
     	Response response = given().pathParam("username",username)
-    	    	.when().get(Route.deleteUser);    	    	
+    	    	.when().delete(Route.deleteUser);    	    	
     	    	return response; 
     }
 
