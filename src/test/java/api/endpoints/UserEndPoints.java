@@ -30,7 +30,7 @@ public class UserEndPoints {
     	    	.accept(ContentType.JSON)
     	    	.pathParam("username", username)
     	    	.body(payload)
-    	    	.when().post(Route.updateUser);    	    	
+    	    	.when().put(Route.updateUser);    	    	
     	    	return response;
     }
     

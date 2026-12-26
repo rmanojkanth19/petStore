@@ -6,7 +6,7 @@
       <class name="api.test.UserTests">
         <methods>
           <include name="setUpdata"/>
-          <include name="getUser"/>
+          <include name="getUserAfterDelete"/>
         </methods>
       </class> <!-- api.test.UserTests -->
     </classes>
