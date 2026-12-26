@@ -1,10 +1,12 @@
 package api.test;
 
+import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
 import api.endpoints.UserEndPoints;
 import api.payload.User;
+import io.restassured.response.Response;
 import net.datafaker.Faker;
 
 public class UserTests {
@@ -18,7 +20,7 @@ public class UserTests {
 		faker=new Faker();
 		userpayload=new User();
 		userpayload.setId(faker.idNumber().hashCode());
-		userpayload.setUserName(faker.name().name());
+		userpayload.setUsername(faker.name().name());
 		userpayload.setFirstName(faker.name().firstName());
 		userpayload.setLastName(faker.name().lastName());
 		userpayload.setEmail(faker.internet().safeEmailAddress());
@@ -29,45 +31,63 @@ public class UserTests {
 	@Test(priority=1)
 	public void createUser()
 	{
-		UserEndPoints.createUser(userpayload).then().log().all().assertThat().statusCode(200);
-		System.out.println(this.userpayload.getUserName());
+		System.out.println("Inside create user");
+		Response response = UserEndPoints.createUser(userpayload);
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
 	}
 	
 	@Test(priority=2)
 	public void getUser()
 	{
-		//System.out.println(this.userpayload.getUserName());
-		String username = this.userpayload.getUserName();
-		System.out.println(username);
-		UserEndPoints.getUser(username).then().log().all().assertThat().statusCode(200);
+		System.out.println("Inside get user");
+		Response response = UserEndPoints.getUser(this.userpayload.getUsername());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
 	}
 	
-	/*
+
 	@Test(priority=3)
 	public void updateUser()
 	{
-		UserEndPoints.updateUser(userpayload, this.userpayload.getUserName()).then().log().all().assertThat().statusCode(200);
+		System.out.println("Inside update user");
+		userpayload.setFirstName(faker.name().firstName());
+		userpayload.setLastName(faker.name().lastName());
+		userpayload.setPhone(faker.phoneNumber().phoneNumber());
+		Response response = UserEndPoints.updateUser(userpayload, this.userpayload.getUsername());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+
 	}
-	
 	@Test(priority=4)
 	public void getUserAfterUpdate()
 	{
-		UserEndPoints.getUser(this.userpayload.getUserName()).then().log().all().assertThat().statusCode(200);
+		System.out.println("Inside get user after update user");
+		Response response = UserEndPoints.getUser(this.userpayload.getUsername());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+
 	}
 	
 	@Test(priority=5)
 	public void deleteUser()
 	{
-		UserEndPoints.deleteUser(this.userpayload.getUserName()).then().log().all().assertThat().statusCode(200);
+		System.out.println("Delete user");
+		Response response = UserEndPoints.deleteUser(this.userpayload.getUsername());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
 	}
 	
 	@Test(priority=6)
 	public void getUserAfterDelete()
 	{
-		UserEndPoints.getUser(this.userpayload.getUserName()).then().log().all().assertThat().statusCode(200);
+		System.out.println("Inside get user after delete user");
+		Response response = UserEndPoints.getUser(this.userpayload.getUsername());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),404);
 	}
 	
-	*/
+
 	
 
 }

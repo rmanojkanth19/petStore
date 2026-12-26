@@ -32,14 +32,14 @@ public class UserEndPoints {
     	    	.accept(ContentType.JSON)
     	    	.pathParam("username", username)
     	    	.body(payload)
-    	    	.when().post(Route.updateUser);    	    	
+    	    	.when().put(Route.updateUser);    	    	
     	    	return response;
     }
     
     public static Response deleteUser(String username)
     {
     	Response response = given().pathParam("username",username)
-    	    	.when().get(Route.deleteUser);    	    	
+    	    	.when().delete(Route.deleteUser);    	    	
     	    	return response; 
     }
 
