@@ -30,7 +30,7 @@ public class UserTests {
 	public void createUser()
 	{
 		UserEndPoints.createUser(userpayload).then().log().all().assertThat().statusCode(200);
-		//System.out.println(this.userpayload.getUserName());
+		System.out.println(this.userpayload.getUserName());
 	}
 	
 	@Test(priority=2)
@@ -38,6 +38,7 @@ public class UserTests {
 	{
 		//System.out.println(this.userpayload.getUserName());
 		String username = this.userpayload.getUserName();
+		System.out.println(username);
 		UserEndPoints.getUser(username).then().log().all().assertThat().statusCode(200);
 	}
 	
