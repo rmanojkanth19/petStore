@@ -8,7 +8,7 @@ public class DataProviders {
 
     @DataProvider(name="Data")
     public String[][] getAllData() throws IOException {
-        String path = System.getProperty("user.dir")+"//Userdata.xlsx";
+        String path = System.getProperty("user.dir")+"//testData//Userdata.xlsx";
         ExcelUtility excelUtility = new ExcelUtility(path);
 
         int rowCount = excelUtility.getRowCount("Sheet1");
@@ -16,7 +16,7 @@ public class DataProviders {
 
         String apidata[][] = new String[rowCount][colCount];
 
-        for(int i=1;i<rowCount;i++)
+        for(int i=1;i<=rowCount;i++)
         {
             for(int j=0;j<colCount;j++)
             {
@@ -27,7 +27,7 @@ public class DataProviders {
     }
     @DataProvider(name="Username")
     public String[] getUserNames() throws IOException {
-        String path = System.getProperty("user.dir")+"//Userdata.xlsx";
+        String path = System.getProperty("user.dir")+"//testData//Userdata.xlsx";
         ExcelUtility excelUtility = new ExcelUtility(path);
 
         int rownum = excelUtility.getRowCount("Sheet1");
