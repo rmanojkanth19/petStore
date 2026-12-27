@@ -20,6 +20,8 @@ public class UserEndPoints {
     public static Response getUser(String username)
     {
     	Response response = given().pathParam("username",username)
+				.contentType(ContentType.JSON)
+				.accept(ContentType.JSON)
     	    	.when().get(Route.getUser);    	    	
     	    	return response; 
     }
