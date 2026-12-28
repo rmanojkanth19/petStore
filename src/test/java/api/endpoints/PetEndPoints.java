@@ -14,7 +14,7 @@ public class PetEndPoints {
 		return response;
 	}
 	
-	public static Response getPetById(String petId)
+	public static Response getPetById(int petId)
 	{
 		Response response = given().pathParam("petId",petId)
 				.accept(ContentType.JSON).contentType(ContentType.JSON)
