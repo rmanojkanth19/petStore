@@ -2,6 +2,10 @@ package api.test;
 
 import java.util.List;
 
+import io.restassured.response.Response;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -15,7 +19,7 @@ public class PetTests {
 	
 	Faker faker;
 	Pet petPayload;
-	
+	Logger logger = LogManager.getLogger(PetTests.class);
 	
 	@BeforeClass()
 	public void setupData()
@@ -47,11 +51,27 @@ public class PetTests {
 		petPayload.setStatus(faker.database().sqlState());
 	}
 	
-	@Test
+	@Test(priority = 1)
 	public void createPet()
 	{
-		PetEndPoints.addAPet(petPayload).then().log().all().assertThat().statusCode(200);
+		logger.info("Creating a pet");
+		Response response = PetEndPoints.addAPet(petPayload);
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+		logger.info("Pet created successfully");
 	}
+
+	@Test
+	public void getPet()
+	{
+		logger.info("searching for the pet with id");
+		Response response = PetEndPoints.getPetById(this.petPayload.getId());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+		logger.info("Pet found successfully");
+	}
+
+
 	
 
 }
