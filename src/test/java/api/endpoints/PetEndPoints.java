@@ -29,7 +29,7 @@ public class PetEndPoints {
 		return response;
 	}
 	
-	public static Response deletePetById(String petId)
+	public static Response deletePetById(int petId)
 	{
 		Response response = given().pathParam("petId",petId)
 				.accept(ContentType.JSON).contentType(ContentType.JSON)

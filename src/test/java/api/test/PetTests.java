@@ -61,7 +61,7 @@ public class PetTests {
 		logger.info("Pet created successfully");
 	}
 
-	@Test
+	@Test(priority =2)
 	public void getPet()
 	{
 		logger.info("searching for the pet with id");
@@ -69,6 +69,16 @@ public class PetTests {
 		response.then().log().all();
 		Assert.assertEquals(response.getStatusCode(),200);
 		logger.info("Pet found successfully");
+	}
+
+	@Test(priority = 3)
+	public void deletePet()
+	{
+		logger.info("Delete a pet");
+		Response response = PetEndPoints.deletePetById(this.petPayload.getId());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+		logger.info("Pet deleted successfully");
 	}
 
 
