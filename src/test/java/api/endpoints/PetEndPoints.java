@@ -22,9 +22,12 @@ public class PetEndPoints {
 		return response;
 	}
 	
-	public static Response updatePetById(Pet payload, String petId)
+	public static Response updatePetById(int petId, String name,String status)
 	{
-		Response response = given().accept(ContentType.JSON).contentType(ContentType.JSON).body(payload)
+		Response response = given().accept(ContentType.JSON).contentType(ContentType.URLENC)
+				.pathParam("petId", petId)
+				.formParam("name", name)
+	            .formParam("status", status)
 	            .when().post(Route.updatePetById);
 		return response;
 	}

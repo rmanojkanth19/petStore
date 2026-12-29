@@ -1,6 +1,91 @@
-2026-12-28 18:36:07.225 [main] INFO  api.test.UserTests - *********User to be created*******
-2026-12-28 18:36:08.550 [main] INFO  api.test.UserTests - *************User created***********
-2026-12-28 22:21:02.966 [main] INFO  api.test.UserTests - *********User to be created*******
-2026-12-28 22:21:04.441 [main] INFO  api.test.UserTests - *************User created***********
-2026-12-28 22:22:54.255 [main] INFO  api.test.UserTests - *********User to be created*******
-2026-12-28 22:22:55.729 [main] INFO  api.test.UserTests - *************User created***********
+2026-12-29 10:47:48.363 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 10:47:54.083 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 10:47:54.102 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 10:47:55.452 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 10:47:55.458 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 10:47:55.623 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 10:47:58.423 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 10:47:58.429 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 10:48:00.796 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 10:54:03.719 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 10:54:07.689 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 10:54:07.701 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 10:54:09.061 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 10:54:09.069 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 10:54:09.137 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 10:54:10.446 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 10:54:10.451 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 10:54:11.752 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:01:35.834 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:01:39.718 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:01:39.733 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:01:41.097 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:01:41.103 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:01:42.489 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:01:43.847 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:01:43.854 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:01:45.788 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:05:52.195 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:05:56.252 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:05:56.264 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:05:58.306 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:05:58.311 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:05:59.612 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:06:00.932 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:06:00.941 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:06:02.186 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:09:41.000 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:09:44.898 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:09:44.910 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:09:47.118 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:09:47.124 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:09:48.510 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:09:49.887 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:09:49.890 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:09:51.185 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:14:27.601 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:14:32.997 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:14:33.009 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:14:34.361 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:14:34.368 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:14:35.670 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:14:36.926 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:14:36.931 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:14:38.207 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:17:36.847 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:17:40.564 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:17:40.574 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:17:42.247 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:17:42.252 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:17:42.361 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:17:43.976 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:17:43.982 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:17:45.554 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:22:58.409 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:23:01.072 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:23:01.079 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:23:02.358 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:23:02.361 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:23:03.622 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:23:04.863 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:23:04.865 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:23:06.147 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:26:10.935 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 11:26:14.008 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 11:26:14.014 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:26:15.333 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 11:26:15.335 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 11:26:16.588 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 11:26:17.877 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 11:26:17.880 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 11:26:19.173 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 12:07:48.737 [main] INFO  api.test.PetTests - Creating a pet
+2026-12-29 12:07:51.518 [main] INFO  api.test.PetTests - Pet created successfully
+2026-12-29 12:07:51.524 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 12:07:52.830 [main] INFO  api.test.PetTests - Pet found successfully
+2026-12-29 12:07:52.833 [main] INFO  api.test.PetTests - Updating the pet
+2026-12-29 12:07:54.128 [main] INFO  api.test.PetTests - updated pet
+2026-12-29 12:07:54.131 [main] INFO  api.test.PetTests - Delete a pet
+2026-12-29 12:07:55.380 [main] INFO  api.test.PetTests - Pet deleted successfully
+2026-12-29 12:07:55.382 [main] INFO  api.test.PetTests - searching for the pet with id
+2026-12-29 12:07:56.624 [main] INFO  api.test.PetTests - Pet found successfully

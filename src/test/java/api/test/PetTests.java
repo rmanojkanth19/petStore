@@ -1,5 +1,6 @@
 package api.test;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import io.restassured.response.Response;
@@ -70,8 +71,22 @@ public class PetTests {
 		Assert.assertEquals(response.getStatusCode(),200);
 		logger.info("Pet found successfully");
 	}
+	
+	
+	@Test(priority=3)
+	public void updatePet()
+	{
+		logger.info("Updating the pet");	
+		
+		petPayload.setName(faker.name().firstName());		
+		petPayload.setStatus(faker.database().sqlState());
+		Response response = PetEndPoints.updatePetById(petPayload.getId(),petPayload.getName(),petPayload.getStatus());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),200);
+		logger.info("updated pet");
+	}
 
-	@Test(priority = 3)
+	@Test(priority = 4)
 	public void deletePet()
 	{
 		logger.info("Delete a pet");
@@ -79,6 +94,16 @@ public class PetTests {
 		response.then().log().all();
 		Assert.assertEquals(response.getStatusCode(),200);
 		logger.info("Pet deleted successfully");
+	}
+	
+	@Test(priority =5)
+	public void getPetAfterDelete()
+	{
+		logger.info("searching for the pet with id");
+		Response response = PetEndPoints.getPetById(this.petPayload.getId());
+		response.then().log().all();
+		Assert.assertEquals(response.getStatusCode(),404);
+		logger.info("Pet found successfully");
 	}
 
 
